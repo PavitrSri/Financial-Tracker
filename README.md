@@ -36,24 +36,6 @@ The Financial Transaction Tracker is a JavaFX desktop application designed to he
 
 ---
 
-## Project Structure
-
-src/
-├── Category.java            # Handles categories and auto-assignment logic
-├── CategoryModel.java       # Stores per-buyer totals per category
-├── Exporter.java            # Handles CSV/XLSX exports, summaries, and reports
-├── ExportPreviewRow.java    # Supports export preview functionality
-├── FTTController.java       # Main controller connecting UI and models
-├── FTTViewBuilder.java      # Builds JavaFX UI components
-├── Main.java                # Entry point of the application
-├── MonthlyTotalModel.java   # Tracks monthly totals
-├── Reader.java              # Reads CSV/Excel input files
-├── TotalMonthlyByBuyer.java # Summarizes monthly totals per buyer
-├── Transaction.java         # Represents individual transactions
-├── TransactionModel.java    # Model representation for UI binding
-
----
-
 ## How to Run
 1. Ensure Maven is installed.
 2. Clone the repository.
@@ -64,7 +46,7 @@ src/
 
 ---
 
-## Future Enhancements (All being implemented by Pavitra Srivastava (Me))
+## Future Enhancements (All being implemented by Pavitra Srivastava)
 - Database storage for persistent transaction management.
 - Web-based dashboard for visualization of spending trends.
 - Advanced analytics (ROI, category trends, month-to-month comparisons).
