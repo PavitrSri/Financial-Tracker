@@ -1,17 +1,17 @@
 # Financial Transaction Tracker (FTT)
 
 Contributing Authors:
-- Queszel Martin
 - Pavitra Srivastava
+- Queszel Martin
 - T Nguyen Thanh Khoi
 - D Tran Gia Khanh
 
----
+
 
 ## Overview
 The Financial Transaction Tracker is a JavaFX desktop application designed to help users track, categorize, and analyze personal or family financial transactions. It supports multiple buyers, categorization of expenses, and provides detailed export reports in CSV and Excel formats.
 
----
+
 
 ## Features
 
@@ -34,7 +34,7 @@ The Financial Transaction Tracker is a JavaFX desktop application designed to he
 - Data Structures: HashMaps, ObservableLists, and custom models for buyers and categories.
 - Extensible: Can add new categories or buyers easily.
 
----
+
 
 ## How to Run
 1. Ensure Maven is installed.
@@ -44,9 +44,9 @@ The Financial Transaction Tracker is a JavaFX desktop application designed to he
 4. Run the application:
    mvn javafx:run
 
----
 
-## Future Enhancements (All being implemented by Pavitra Srivastava)
+
+## Future Enhancements (Currently being implemented by Pavitra Srivastava)
 - Database storage for persistent transaction management.
 - Web-based dashboard for visualization of spending trends.
 - Advanced analytics (ROI, category trends, month-to-month comparisons).
