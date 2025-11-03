@@ -46,8 +46,4 @@ The Financial Transaction Tracker is a JavaFX desktop application designed to he
 
 
 
-## Future Enhancements (Currently being implemented by Pavitra Srivastava)
-- Database storage for persistent transaction management.
-- Web-based dashboard for visualization of spending trends.
-- Advanced analytics (ROI, category trends, month-to-month comparisons).
-- Automated ETL pipeline to ingest multiple sources.
+
