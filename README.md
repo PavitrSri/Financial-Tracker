@@ -14,28 +14,28 @@ The Financial Transaction Tracker is a robust desktop application that enables u
 
 ### Core Functionality
 
-✅ **Transaction Import**
+ **Transaction Import**
 - Reads CSV/Excel files containing bank transaction data
 - Custom Reader class with error handling and data validation
 - Supports large transaction files (10,000+ records)
 
-✅ **Intelligent Expense Categorization**
+ **Intelligent Expense Categorization**
 - Automatic categorization based on transaction descriptions and keyword mapping
 - Custom category creation and management
 - Category-based spending analytics
 
-✅ **Multi-Buyer Support**
+ **Multi-Buyer Support**
 - Assign transactions to different buyers
 - Track individual and shared expenses
 - Per-buyer spending analysis
 
-✅ **Advanced Export & Reporting**
+ **Advanced Export & Reporting**
 - Export to CSV/XLSX formats
 - Category and buyer breakdowns
 - Monthly summary sheets
 - Text-based spending trend reports
 
-✅ **MVC Architecture**
+ **MVC Architecture**
 - Clean separation of Model, View, and Controller
 - Maintainable, scalable codebase
 
